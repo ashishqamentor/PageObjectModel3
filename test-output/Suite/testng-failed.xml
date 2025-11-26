@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <parameter name="promo" value="qamentor"/>
+  <parameter name="country" value="India"/>
+  <parameter name="path" value="./Data/login.xlsx"/>
+  <parameter name="index" value="1"/>
+  <parameter name="url" value="https://rahulshettyacademy.com/seleniumPractise/#/"/>
+  <listeners>
+    <listener class-name="TestPackage.Listen"/>
+  </listeners>
+  <test thread-count="5" parallel="tests" name="Test2(failed)">
+    <classes>
+      <class name="TestPackage.loginTest">
+        <methods>
+          <include name="login" invocation-numbers="1"/>
+          <include name="terminate"/>
+          <include name="initalize"/>
+        </methods>
+      </class> <!-- TestPackage.loginTest -->
+    </classes>
+  </test> <!-- Test2(failed) -->
+</suite> <!-- Failed suite [Suite] -->
