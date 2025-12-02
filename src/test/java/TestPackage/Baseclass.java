@@ -4,6 +4,7 @@ import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;
 import java.io.IOException;
+import java.net.URL;
 import java.time.Duration;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
@@ -14,12 +15,15 @@ import org.apache.poi.xssf.usermodel.XSSFRow;
 import org.apache.poi.xssf.usermodel.XSSFSheet;
 import org.apache.poi.xssf.usermodel.XSSFWorkbook;
 import org.openqa.selenium.OutputType;
+import org.openqa.selenium.Platform;
 import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.edge.EdgeOptions;
+import org.openqa.selenium.remote.DesiredCapabilities;
+import org.openqa.selenium.remote.RemoteWebDriver;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.BeforeTest;
@@ -47,27 +51,41 @@ public class Baseclass
 		p.load(fis);
 		String browser = p.getProperty("browser");
 		String mode = p.getProperty("mode");
+		String env = p.getProperty("env");  // gives me info about where to run local or remote
 		
-		if(browser.equalsIgnoreCase("chrome"))
+		if(env.equalsIgnoreCase("remote"))  //local
 		{
-			ChromeOptions op = new ChromeOptions();
-			op.addArguments("--incognito");
-			if(mode.equalsIgnoreCase("headless"))
-			{
-				op.addArguments("headless");
-			}
-			w= new ChromeDriver(op);
+			DesiredCapabilities cap = new DesiredCapabilities();
+			cap.setBrowserName(browser);
+			cap.getBrowserVersion();
+			
+			URL url = new URL("http://localhost:4444/wd/hub"); //http://localhost:4444/ui/ 
+			w = new RemoteWebDriver(url, cap);
+			
 		}
-		
-		if(browser.equalsIgnoreCase("edge"))
+		else 
 		{
-			EdgeOptions op = new EdgeOptions();
-			op.addArguments("inprivate");
-			if(mode.equalsIgnoreCase("headless"))
+			if(browser.equalsIgnoreCase("chrome"))
 			{
-				op.addArguments("headless");
+				ChromeOptions op = new ChromeOptions();
+				op.addArguments("--incognito");
+				if(mode.equalsIgnoreCase("headless"))
+				{
+					op.addArguments("headless");
+				}
+				w= new ChromeDriver(op);
 			}
-			w= new EdgeDriver(op);
+			
+			if(browser.equalsIgnoreCase("edge"))
+			{
+				EdgeOptions op = new EdgeOptions();
+				op.addArguments("inprivate");
+				if(mode.equalsIgnoreCase("headless"))
+				{
+					op.addArguments("headless");
+				}
+				w= new EdgeDriver(op);
+			}
 		}
 		
 		w.manage().window().maximize();

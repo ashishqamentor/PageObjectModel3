@@ -24,7 +24,7 @@ public class Listen extends Baseclass implements ITestListener
 		String testname =result.getMethod().getMethodName();
 		test= extent.createTest(testname);
 		thread.set(test);
-		thread.get()  .info("ashish doing pageobject model");
+		thread.get().info("ashish doing pageobject model");
 				
 	}
 

@@ -1,31 +1,117 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+<testng-results ignored="0" total="7" passed="6" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-11-26T10:28:52 IST" name="Default suite" finished-at="2025-11-26T10:28:52 IST" duration-ms="70">
+  <suite started-at="2025-12-01T10:04:51 IST" name="Suite" finished-at="2025-12-01T10:05:14 IST" duration-ms="23065">
     <groups>
     </groups>
-    <test started-at="2025-11-26T10:28:52 IST" name="Default test" finished-at="2025-11-26T10:28:52 IST" duration-ms="70">
+    <test started-at="2025-12-01T10:04:51 IST" name="Test1" finished-at="2025-12-01T10:05:14 IST" duration-ms="22526">
       <class name="TestPackage.greenkartTest">
-        <test-method signature="verify_end_to_end(java.lang.String,java.lang.String,java.lang.String,java.lang.String,int)[pri:0, instance:TestPackage.greenkartTest@712625fd]" started-at="2025-11-26T10:28:52 IST" name="verify_end_to_end" finished-at="2025-11-26T10:28:52 IST" duration-ms="0" status="FAIL">
-          <exception class="org.testng.TestNGException">
+        <test-method is-config="true" signature="initalize()[pri:0, instance:TestPackage.greenkartTest@1fde5d22]" started-at="2025-12-01T10:04:51 IST" name="initalize" finished-at="2025-12-01T10:04:53 IST" duration-ms="2077" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initalize -->
+        <test-method signature="verify_end_to_end(java.lang.String,java.lang.String,java.lang.String,java.lang.String,int)[pri:0, instance:TestPackage.greenkartTest@1fde5d22]" started-at="2025-12-01T10:04:53 IST" name="verify_end_to_end" finished-at="2025-12-01T10:05:13 IST" duration-ms="19686" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[https://rahulshettyacademy.com/seleniumPractise/#/]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[qamentor]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[India]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[./Data/login.xlsx]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_end_to_end -->
+        <test-method is-config="true" signature="terminate()[pri:0, instance:TestPackage.greenkartTest@1fde5d22]" started-at="2025-12-01T10:05:13 IST" name="terminate" finished-at="2025-12-01T10:05:14 IST" duration-ms="515" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- terminate -->
+      </class> <!-- TestPackage.greenkartTest -->
+    </test> <!-- Test1 -->
+    <test started-at="2025-12-01T10:04:51 IST" name="Test2" finished-at="2025-12-01T10:05:14 IST" duration-ms="23065">
+      <class name="TestPackage.loginTest">
+        <test-method is-config="true" signature="initalize()[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:04:52 IST" name="initalize" finished-at="2025-12-01T10:04:54 IST" duration-ms="1900" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initalize -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:04:54 IST" name="login" data-provider="excel" finished-at="2025-12-01T10:04:55 IST" duration-ms="1400" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[standard_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="terminate()[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:04:56 IST" name="terminate" finished-at="2025-12-01T10:04:56 IST" duration-ms="205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- terminate -->
+        <test-method is-config="true" signature="initalize()[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:04:56 IST" name="initalize" finished-at="2025-12-01T10:04:57 IST" duration-ms="1220" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initalize -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:04:57 IST" name="login" data-provider="excel" finished-at="2025-12-01T10:04:59 IST" duration-ms="1157" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[locked_out_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
             <message>
-              <![CDATA[
-Parameter 'url' is required by @Test on method verify_end_to_end but has not been marked @Optional or defined
-in C:\Users\koush\AppData\Local\Temp\testng-eclipse--1520419210\testng-customsuite.xml]]>
+              <![CDATA[expected [https://www.saucedemo.com/inventory.html] but found [https://www.saucedemo.com/]]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.testng.TestNGException: 
-Parameter 'url' is required by @Test on method verify_end_to_end but has not been marked @Optional or defined
-in C:\Users\koush\AppData\Local\Temp\testng-eclipse--1520419210\testng-customsuite.xml
-at org.testng.internal.Parameters.createParams(Parameters.java:264)
-at org.testng.internal.Parameters.createParametersForMethod(Parameters.java:352)
-at org.testng.internal.Parameters.createParameters(Parameters.java:690)
-at org.testng.internal.Parameters.handleParameters(Parameters.java:885)
-at org.testng.internal.Parameters.handleParameters(Parameters.java:734)
-at org.testng.internal.invokers.ParameterHandler.handleParameters(ParameterHandler.java:72)
-at org.testng.internal.invokers.ParameterHandler.createParameters(ParameterHandler.java:51)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:949)
+              <![CDATA[java.lang.AssertionError: expected [https://www.saucedemo.com/inventory.html] but found [https://www.saucedemo.com/]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at Pages.loginpage.doLogin(loginpage.java:34)
+at TestPackage.loginTest.login(loginTest.java:19)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
 at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
 at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
 at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
@@ -33,25 +119,119 @@ at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
 at org.testng.TestRunner.privateRun(TestRunner.java:741)
 at org.testng.TestRunner.run(TestRunner.java:616)
 at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
 ]]>
             </full-stacktrace>
-          </exception> <!-- org.testng.TestNGException -->
+          </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verify_end_to_end -->
-      </class> <!-- TestPackage.greenkartTest -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="terminate()[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:04:59 IST" name="terminate" finished-at="2025-12-01T10:04:59 IST" duration-ms="183" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- terminate -->
+        <test-method is-config="true" signature="initalize()[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:04:59 IST" name="initalize" finished-at="2025-12-01T10:05:00 IST" duration-ms="1005" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initalize -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:05:00 IST" name="login" data-provider="excel" finished-at="2025-12-01T10:05:01 IST" duration-ms="1048" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[problem_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="terminate()[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:05:01 IST" name="terminate" finished-at="2025-12-01T10:05:01 IST" duration-ms="173" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- terminate -->
+        <test-method is-config="true" signature="initalize()[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:05:01 IST" name="initalize" finished-at="2025-12-01T10:05:03 IST" duration-ms="1056" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initalize -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:05:03 IST" name="login" data-provider="excel" finished-at="2025-12-01T10:05:09 IST" duration-ms="6011" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[performance_glitch_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="terminate()[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:05:09 IST" name="terminate" finished-at="2025-12-01T10:05:09 IST" duration-ms="174" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- terminate -->
+        <test-method is-config="true" signature="initalize()[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:05:09 IST" name="initalize" finished-at="2025-12-01T10:05:10 IST" duration-ms="1019" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initalize -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:05:10 IST" name="login" data-provider="excel" finished-at="2025-12-01T10:05:11 IST" duration-ms="956" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[error_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="terminate()[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:05:11 IST" name="terminate" finished-at="2025-12-01T10:05:12 IST" duration-ms="361" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- terminate -->
+        <test-method is-config="true" signature="initalize()[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:05:12 IST" name="initalize" finished-at="2025-12-01T10:05:13 IST" duration-ms="1310" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initalize -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:05:13 IST" name="login" data-provider="excel" finished-at="2025-12-01T10:05:14 IST" duration-ms="1074" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[visual_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="terminate()[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:05:14 IST" name="terminate" finished-at="2025-12-01T10:05:14 IST" duration-ms="159" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- terminate -->
+      </class> <!-- TestPackage.loginTest -->
+    </test> <!-- Test2 -->
+  </suite> <!-- Suite -->
 </testng-results>

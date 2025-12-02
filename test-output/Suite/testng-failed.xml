@@ -13,8 +13,8 @@
     <classes>
       <class name="TestPackage.loginTest">
         <methods>
-          <include name="login" invocation-numbers="1"/>
           <include name="terminate"/>
+          <include name="login" invocation-numbers="1"/>
           <include name="initalize"/>
         </methods>
       </class> <!-- TestPackage.loginTest -->
