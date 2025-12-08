@@ -39,9 +39,9 @@ import Pages.loginpage;
 public class Baseclass 
 {
 	public WebDriver w ;
-	dashboard d ;
-	checkout c;
-	loginpage l;
+	public dashboard d ;
+	public checkout c;
+	public loginpage l;
 
 	@BeforeMethod
 	public void initalize() throws Exception

@@ -25,7 +25,7 @@
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">1 suite, 1 failed test</span>
+      <span class="top-banner-font-1">1 suite</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -39,7 +39,7 @@
         <div class="rounded-window">
           <div class="suite-header light-rounded-window-top">
             <a href="#" panel-name="suite-Suite" class="navigator-link">
-              <span class="suite-name border-failed">Suite</span>
+              <span class="suite-name border-passed">Suite</span>
             </a> <!-- navigator-link -->
           </div> <!-- suite-header light-rounded-window-top -->
           <div class="navigator-suite-content">
@@ -50,12 +50,12 @@
               <ul>
                 <li>
                   <a href="#" panel-name="test-xml-Suite" class="navigator-link ">
-                    <span>C:\Users\koush\eclipse-workspace\PageObjectModel3\parallel.xml</span>
+                    <span>C:\Users\koush\eclipse-workspace\PageObjectModel3\login.xml</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
                   <a href="#" panel-name="testlist-Suite" class="navigator-link ">
-                    <span class="test-stats">2 tests</span>
+                    <span class="test-stats">1 test</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
@@ -92,21 +92,7 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">7 methods, 1 failed,   6 passed</span>
-                  </li>
-                  <li>
-                    <span class="method-list-title failed">Failed methods</span>
-                    <span class="show-or-hide-methods failed">
-                      <a href="#" panel-name="suite-Suite" class="hide-methods failed suite-Suite"> (hide)</a> <!-- hide-methods failed suite-Suite -->
-                      <a href="#" panel-name="suite-Suite" class="show-methods failed suite-Suite"> (show)</a> <!-- show-methods failed suite-Suite -->
-                    </span>
-                    <div class="method-list-content failed suite-Suite">
-                      <span>
-                        <img src="failed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="TestPackage.loginTest" class="method navigator-link" hash-for-method="login(locked_out_user, secret_sauce)">login(locked_out_user, secret_sauce)</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                    </div> <!-- method-list-content failed suite-Suite -->
+                    <span class="method-stats">4 methods,   4 passed</span>
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -122,27 +108,17 @@
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="TestPackage.loginTest" class="method navigator-link" hash-for-method="login(error_user, secret_sauce)">login(error_user, secret_sauce)</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-Suite" title="TestPackage.loginTest" class="method navigator-link" hash-for-method="login(visual_user, secret_sauce)">login(visual_user, secret_sauce)</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="TestPackage.loginTest" class="method navigator-link" hash-for-method="login(error_user, secret_sauce)">login(error_user, secret_sauce)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-Suite" title="TestPackage.loginTest" class="method navigator-link" hash-for-method="login(problem_user, secret_sauce)">login(problem_user, secret_sauce)</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="TestPackage.loginTest" class="method navigator-link" hash-for-method="login(performance_glitch_user, secret_sauce)">login(performance_glitch_user, secret_sauce)</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="TestPackage.greenkartTest" class="method navigator-link" hash-for-method="verify_end_to_end(https://rahulshettyacademy.com/seleniumPractise/#/, qamentor, India, ./Data/login.xlsx, 1)">verify_end_to_end(https://rahulshettyacademy.com/seleniumPractise/#/, qamentor, India, ./Data/login.xlsx, 1)</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content passed suite-Suite -->
@@ -157,32 +133,6 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-Suite" class="panel Suite">
-          <div class="suite-Suite-class-failed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="failed.png"/>
-              <span class="class-name">TestPackage.loginTest</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="login(locked_out_user, secret_sauce)">
-                  </a> <!-- login(locked_out_user, secret_sauce) -->
-                  <span class="method-name">login</span>
-                  <span class="parameters">(locked_out_user,secret_sauce)</span>
-                  <div class="stack-trace">java.lang.AssertionError: expected [https://www.saucedemo.com/inventory.html] but found [https://www.saucedemo.com/]
-	at Pages.loginpage.doLogin(loginpage.java:34)
-	at TestPackage.loginTest.login(loginTest.java:19)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-... Removed 21 stack frames
-</div> <!-- stack-trace -->
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Suite-class-failed -->
           <div class="suite-Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
@@ -199,18 +149,18 @@
               </div> <!-- method -->
               <div class="method">
                 <div class="method-content">
-                  <a name="login(error_user, secret_sauce)">
-                  </a> <!-- login(error_user, secret_sauce) -->
-                  <span class="method-name">login</span>
-                  <span class="parameters">(error_user,secret_sauce)</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
                   <a name="login(visual_user, secret_sauce)">
                   </a> <!-- login(visual_user, secret_sauce) -->
                   <span class="method-name">login</span>
                   <span class="parameters">(visual_user,secret_sauce)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="login(error_user, secret_sauce)">
+                  </a> <!-- login(error_user, secret_sauce) -->
+                  <span class="method-name">login</span>
+                  <span class="parameters">(error_user,secret_sauce)</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
               <div class="method">
@@ -221,60 +171,26 @@
                   <span class="parameters">(problem_user,secret_sauce)</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="login(performance_glitch_user, secret_sauce)">
-                  </a> <!-- login(performance_glitch_user, secret_sauce) -->
-                  <span class="method-name">login</span>
-                  <span class="parameters">(performance_glitch_user,secret_sauce)</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Suite-class-passed -->
-          <div class="suite-Suite-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">TestPackage.greenkartTest</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="verify_end_to_end(https://rahulshettyacademy.com/seleniumPractise/#/, qamentor, India, ./Data/login.xlsx, 1)">
-                  </a> <!-- verify_end_to_end(https://rahulshettyacademy.com/seleniumPractise/#/, qamentor, India, ./Data/login.xlsx, 1) -->
-                  <span class="method-name">verify_end_to_end</span>
-                  <span class="parameters">(https://rahulshettyacademy.com/seleniumPractise/#/,qamentor,India,./Data/login.xlsx,1)</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
           </div> <!-- suite-Suite-class-passed -->
         </div> <!-- panel Suite -->
         <div panel-name="test-xml-Suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">C:\Users\koush\eclipse-workspace\PageObjectModel3\parallel.xml</span>
+            <span class="header-content">C:\Users\koush\eclipse-workspace\PageObjectModel3\login.xml</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <pre>
 &lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
 &lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
-&lt;suite parallel=&quot;tests&quot; name=&quot;Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
-  &lt;parameter name=&quot;promo&quot; value=&quot;qamentor&quot;/&gt;
-  &lt;parameter name=&quot;country&quot; value=&quot;India&quot;/&gt;
-  &lt;parameter name=&quot;path&quot; value=&quot;./Data/login.xlsx&quot;/&gt;
-  &lt;parameter name=&quot;index&quot; value=&quot;1&quot;/&gt;
-  &lt;parameter name=&quot;url&quot; value=&quot;https://rahulshettyacademy.com/seleniumPractise/#/&quot;/&gt;
+&lt;suite name=&quot;Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
   &lt;listeners&gt;
     &lt;listener class-name=&quot;TestPackage.Listen&quot;/&gt;
   &lt;/listeners&gt;
-  &lt;test thread-count=&quot;5&quot; parallel=&quot;tests&quot; name=&quot;Test1&quot; verbose=&quot;0&quot;&gt;
-    &lt;classes&gt;
-      &lt;class name=&quot;TestPackage.greenkartTest&quot;/&gt;
-    &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- Test1 --&gt;
-  &lt;test thread-count=&quot;5&quot; parallel=&quot;tests&quot; name=&quot;Test2&quot; verbose=&quot;0&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Test&quot; verbose=&quot;0&quot;&gt;
     &lt;classes&gt;
       &lt;class name=&quot;TestPackage.loginTest&quot;/&gt;
     &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- Test2 --&gt;
+  &lt;/test&gt; &lt;!-- Test --&gt;
 &lt;/suite&gt; &lt;!-- Suite --&gt;
             </pre>
           </div> <!-- main-panel-content rounded-window-bottom -->
@@ -286,10 +202,7 @@
           <div class="main-panel-content rounded-window-bottom">
             <ul>
               <li>
-                <span class="test-name">Test1 (1 class)</span>
-              </li>
-              <li>
-                <span class="test-name">Test2 (1 class)</span>
+                <span class="test-name">Test (1 class)</span>
               </li>
             </ul>
           </div> <!-- main-panel-content rounded-window-bottom -->
@@ -315,40 +228,28 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(7);
+data.addRows(4);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'verify_end_to_end')
-data.setCell(0, 2, 'TestPackage.greenkartTest')
-data.setCell(0, 3, 21096);
+data.setCell(0, 1, 'login')
+data.setCell(0, 2, 'TestPackage.loginTest')
+data.setCell(0, 3, 934);
 data.setCell(1, 0, 1)
 data.setCell(1, 1, 'login')
 data.setCell(1, 2, 'TestPackage.loginTest')
-data.setCell(1, 3, 6569);
+data.setCell(1, 3, 735);
 data.setCell(2, 0, 2)
 data.setCell(2, 1, 'login')
 data.setCell(2, 2, 'TestPackage.loginTest')
-data.setCell(2, 3, 2114);
+data.setCell(2, 3, 679);
 data.setCell(3, 0, 3)
 data.setCell(3, 1, 'login')
 data.setCell(3, 2, 'TestPackage.loginTest')
-data.setCell(3, 3, 1180);
-data.setCell(4, 0, 4)
-data.setCell(4, 1, 'login')
-data.setCell(4, 2, 'TestPackage.loginTest')
-data.setCell(4, 3, 1168);
-data.setCell(5, 0, 5)
-data.setCell(5, 1, 'login')
-data.setCell(5, 2, 'TestPackage.loginTest')
-data.setCell(5, 3, 1117);
-data.setCell(6, 0, 6)
-data.setCell(6, 1, 'login')
-data.setCell(6, 2, 'TestPackage.loginTest')
-data.setCell(6, 3, 1002);
+data.setCell(3, 3, 613);
 window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 31 seconds</span>
+              <span class="suite-total-time">Total running time: 2 seconds</span>
               <div id="times-div-Suite">
               </div> <!-- times-div-Suite -->
             </div> <!-- times-div -->
@@ -374,107 +275,54 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
-              <div class="chronological-class-name">TestPackage.greenkartTest</div> <!-- chronological-class-name -->
+              <div class="chronological-class-name">TestPackage.loginTest</div> <!-- chronological-class-name -->
               <div class="configuration-method before">
                 <span class="method-name">initalize</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-method before -->
-            </div> <!-- chronological-class -->
-            <div class="chronological-class">
-              <div class="chronological-class-name">TestPackage.loginTest</div> <!-- chronological-class-name -->
-              <div class="configuration-method before">
-                <span class="method-name">initalize</span>
-                <span class="method-start">2381 ms</span>
-              </div> <!-- configuration-method before -->
-            </div> <!-- chronological-class -->
-            <div class="chronological-class">
-              <div class="chronological-class-name">TestPackage.greenkartTest</div> <!-- chronological-class-name -->
-              <div class="test-method">
-                <span class="method-name">verify_end_to_end(https://rahulshettyacademy.com/seleniumPractise/#/, qamentor, India, ./Data/login.xlsx, 1)</span>
-                <span class="method-start">7711 ms</span>
-              </div> <!-- test-method -->
-            </div> <!-- chronological-class -->
-            <div class="chronological-class">
-              <div class="chronological-class-name">TestPackage.loginTest</div> <!-- chronological-class-name -->
               <div class="test-method">
                 <span class="method-name">login(standard_user, secret_sauce)</span>
-                <span class="method-start">7715 ms</span>
+                <span class="method-start">2995 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">terminate</span>
-                <span class="method-start">10632 ms</span>
+                <span class="method-start">4419 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">initalize</span>
-                <span class="method-start">10920 ms</span>
-              </div> <!-- configuration-method before -->
-              <div class="test-method">
-                <img src="failed.png">
-                </img>
-                <span class="method-name">login(locked_out_user, secret_sauce)</span>
-                <span class="method-start">12353 ms</span>
-              </div> <!-- test-method -->
-              <div class="configuration-method after">
-                <span class="method-name">terminate</span>
-                <span class="method-start">13685 ms</span>
-              </div> <!-- configuration-method after -->
-              <div class="configuration-method before">
-                <span class="method-name">initalize</span>
-                <span class="method-start">13881 ms</span>
+                <span class="method-start">4608 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">login(problem_user, secret_sauce)</span>
-                <span class="method-start">15109 ms</span>
+                <span class="method-start">5945 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">terminate</span>
-                <span class="method-start">16579 ms</span>
+                <span class="method-start">6787 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">initalize</span>
-                <span class="method-start">16808 ms</span>
-              </div> <!-- configuration-method before -->
-              <div class="test-method">
-                <span class="method-name">login(performance_glitch_user, secret_sauce)</span>
-                <span class="method-start">18159 ms</span>
-              </div> <!-- test-method -->
-              <div class="configuration-method after">
-                <span class="method-name">terminate</span>
-                <span class="method-start">24972 ms</span>
-              </div> <!-- configuration-method after -->
-              <div class="configuration-method before">
-                <span class="method-name">initalize</span>
-                <span class="method-start">25183 ms</span>
+                <span class="method-start">7106 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">login(error_user, secret_sauce)</span>
-                <span class="method-start">26500 ms</span>
+                <span class="method-start">8116 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">terminate</span>
-                <span class="method-start">27900 ms</span>
+                <span class="method-start">9034 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">initalize</span>
-                <span class="method-start">28156 ms</span>
+                <span class="method-start">9211 ms</span>
               </div> <!-- configuration-method before -->
-            </div> <!-- chronological-class -->
-            <div class="chronological-class">
-              <div class="chronological-class-name">TestPackage.greenkartTest</div> <!-- chronological-class-name -->
-              <div class="configuration-method after">
-                <span class="method-name">terminate</span>
-                <span class="method-start">29099 ms</span>
-              </div> <!-- configuration-method after -->
-            </div> <!-- chronological-class -->
-            <div class="chronological-class">
-              <div class="chronological-class-name">TestPackage.loginTest</div> <!-- chronological-class-name -->
               <div class="test-method">
                 <span class="method-name">login(visual_user, secret_sauce)</span>
-                <span class="method-start">29467 ms</span>
+                <span class="method-start">10313 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">terminate</span>
-                <span class="method-start">30735 ms</span>
+                <span class="method-start">11224 ms</span>
               </div> <!-- configuration-method after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

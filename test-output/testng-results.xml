@@ -1,237 +1,126 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="7" passed="6" failed="1" skipped="0">
+<testng-results ignored="0" total="5" passed="4" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-12-01T10:04:51 IST" name="Suite" finished-at="2025-12-01T10:05:14 IST" duration-ms="23065">
+  <suite started-at="2025-12-08T10:38:37 IST" name="Suite" finished-at="2025-12-08T10:38:56 IST" duration-ms="19223">
     <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:login_cucumber.logintestrunner@5b799640]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
     </groups>
-    <test started-at="2025-12-01T10:04:51 IST" name="Test1" finished-at="2025-12-01T10:05:14 IST" duration-ms="22526">
-      <class name="TestPackage.greenkartTest">
-        <test-method is-config="true" signature="initalize()[pri:0, instance:TestPackage.greenkartTest@1fde5d22]" started-at="2025-12-01T10:04:51 IST" name="initalize" finished-at="2025-12-01T10:04:53 IST" duration-ms="2077" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- initalize -->
-        <test-method signature="verify_end_to_end(java.lang.String,java.lang.String,java.lang.String,java.lang.String,int)[pri:0, instance:TestPackage.greenkartTest@1fde5d22]" started-at="2025-12-01T10:04:53 IST" name="verify_end_to_end" finished-at="2025-12-01T10:05:13 IST" duration-ms="19686" status="PASS">
+    <test started-at="2025-12-08T10:38:37 IST" name="Test" finished-at="2025-12-08T10:38:56 IST" duration-ms="19223">
+      <class name="login_cucumber.logintestrunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:login_cucumber.logintestrunner@5b799640]" started-at="2025-12-08T10:38:37 IST" name="setUpClass" finished-at="2025-12-08T10:38:37 IST" duration-ms="684" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[https://rahulshettyacademy.com/seleniumPractise/#/]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[qamentor]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[India]]>
-              </value>
-            </param>
-            <param index="3">
-              <value>
-                <![CDATA[./Data/login.xlsx]]>
-              </value>
-            </param>
-            <param index="4">
-              <value>
-                <![CDATA[1]]>
+                <![CDATA[org.testng.TestRunner@2a334bac]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verify_end_to_end -->
-        <test-method is-config="true" signature="terminate()[pri:0, instance:TestPackage.greenkartTest@1fde5d22]" started-at="2025-12-01T10:05:13 IST" name="terminate" finished-at="2025-12-01T10:05:14 IST" duration-ms="515" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- terminate -->
-      </class> <!-- TestPackage.greenkartTest -->
-    </test> <!-- Test1 -->
-    <test started-at="2025-12-01T10:04:51 IST" name="Test2" finished-at="2025-12-01T10:05:14 IST" duration-ms="23065">
-      <class name="TestPackage.loginTest">
-        <test-method is-config="true" signature="initalize()[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:04:52 IST" name="initalize" finished-at="2025-12-01T10:04:54 IST" duration-ms="1900" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- initalize -->
-        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:04:54 IST" name="login" data-provider="excel" finished-at="2025-12-01T10:04:55 IST" duration-ms="1400" status="PASS">
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:login_cucumber.logintestrunner@5b799640]" started-at="2025-12-08T10:38:37 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-12-08T10:38:41 IST" duration-ms="3624" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[standard_user]]>
+                <![CDATA["toverify to verify login"]]>
               </value>
             </param>
             <param index="1">
               <value>
-                <![CDATA[secret_sauce]]>
+                <![CDATA["to verify login functionality."]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- login -->
-        <test-method is-config="true" signature="terminate()[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:04:56 IST" name="terminate" finished-at="2025-12-01T10:04:56 IST" duration-ms="205" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- terminate -->
-        <test-method is-config="true" signature="initalize()[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:04:56 IST" name="initalize" finished-at="2025-12-01T10:04:57 IST" duration-ms="1220" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- initalize -->
-        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:04:57 IST" name="login" data-provider="excel" finished-at="2025-12-01T10:04:59 IST" duration-ms="1157" status="FAIL">
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:login_cucumber.logintestrunner@5b799640]" started-at="2025-12-08T10:38:41 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-12-08T10:38:43 IST" duration-ms="1989" status="FAIL">
           <params>
             <param index="0">
               <value>
-                <![CDATA[locked_out_user]]>
+                <![CDATA["toverify to verify login"]]>
               </value>
             </param>
             <param index="1">
               <value>
-                <![CDATA[secret_sauce]]>
+                <![CDATA["to verify login functionality."]]>
               </value>
             </param>
           </params>
           <exception class="java.lang.AssertionError">
             <message>
-              <![CDATA[expected [https://www.saucedemo.com/inventory.html] but found [https://www.saucedemo.com/]]]>
+              <![CDATA[The following asserts failed:
+expected [https://www.saucedemo.com/inventory.html] but found [https://www.saucedemo.com/]]]>
             </message>
             <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: expected [https://www.saucedemo.com/inventory.html] but found [https://www.saucedemo.com/]
-at org.testng.Assert.fail(Assert.java:111)
-at org.testng.Assert.failNotEquals(Assert.java:1590)
-at org.testng.Assert.assertEqualsImpl(Assert.java:150)
-at org.testng.Assert.assertEquals(Assert.java:132)
-at org.testng.Assert.assertEquals(Assert.java:656)
-at org.testng.Assert.assertEquals(Assert.java:666)
-at Pages.loginpage.doLogin(loginpage.java:34)
-at TestPackage.loginTest.login(loginTest.java:19)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:741)
-at org.testng.TestRunner.run(TestRunner.java:616)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
-at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
-at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-at java.base/java.lang.Thread.run(Thread.java:1583)
+              <![CDATA[java.lang.AssertionError: The following asserts failed:
+expected [https://www.saucedemo.com/inventory.html] but found [https://www.saucedemo.com/]
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+at login_cucumber.loginStepdefination.inventorypage(loginStepdefination.java:47)
+at ✽.Iventory page "https://www.saucedemo.com/inventory.html" should display.(file:///C:/Users/koush/eclipse-workspace/PageObjectModel3/src/test/java/featureFiles/login.feature:7)
 ]]>
             </full-stacktrace>
           </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- login -->
-        <test-method is-config="true" signature="terminate()[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:04:59 IST" name="terminate" finished-at="2025-12-01T10:04:59 IST" duration-ms="183" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- terminate -->
-        <test-method is-config="true" signature="initalize()[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:04:59 IST" name="initalize" finished-at="2025-12-01T10:05:00 IST" duration-ms="1005" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- initalize -->
-        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:05:00 IST" name="login" data-provider="excel" finished-at="2025-12-01T10:05:01 IST" duration-ms="1048" status="PASS">
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:login_cucumber.logintestrunner@5b799640]" started-at="2025-12-08T10:38:43 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-12-08T10:38:51 IST" duration-ms="7581" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[problem_user]]>
+                <![CDATA["toverify to verify login"]]>
               </value>
             </param>
             <param index="1">
               <value>
-                <![CDATA[secret_sauce]]>
+                <![CDATA["to verify login functionality."]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- login -->
-        <test-method is-config="true" signature="terminate()[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:05:01 IST" name="terminate" finished-at="2025-12-01T10:05:01 IST" duration-ms="173" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- terminate -->
-        <test-method is-config="true" signature="initalize()[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:05:01 IST" name="initalize" finished-at="2025-12-01T10:05:03 IST" duration-ms="1056" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- initalize -->
-        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:05:03 IST" name="login" data-provider="excel" finished-at="2025-12-01T10:05:09 IST" duration-ms="6011" status="PASS">
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:login_cucumber.logintestrunner@5b799640]" started-at="2025-12-08T10:38:51 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-12-08T10:38:53 IST" duration-ms="2601" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[performance_glitch_user]]>
+                <![CDATA["toverify to verify login"]]>
               </value>
             </param>
             <param index="1">
               <value>
-                <![CDATA[secret_sauce]]>
+                <![CDATA["to verify login functionality."]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- login -->
-        <test-method is-config="true" signature="terminate()[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:05:09 IST" name="terminate" finished-at="2025-12-01T10:05:09 IST" duration-ms="174" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- terminate -->
-        <test-method is-config="true" signature="initalize()[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:05:09 IST" name="initalize" finished-at="2025-12-01T10:05:10 IST" duration-ms="1019" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- initalize -->
-        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:05:10 IST" name="login" data-provider="excel" finished-at="2025-12-01T10:05:11 IST" duration-ms="956" status="PASS">
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:login_cucumber.logintestrunner@5b799640]" started-at="2025-12-08T10:38:53 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-12-08T10:38:56 IST" duration-ms="2584" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[error_user]]>
+                <![CDATA["toverify to verify login"]]>
               </value>
             </param>
             <param index="1">
               <value>
-                <![CDATA[secret_sauce]]>
+                <![CDATA["to verify login functionality."]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- login -->
-        <test-method is-config="true" signature="terminate()[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:05:11 IST" name="terminate" finished-at="2025-12-01T10:05:12 IST" duration-ms="361" status="PASS">
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:login_cucumber.logintestrunner@5b799640]" started-at="2025-12-08T10:38:56 IST" name="tearDownClass" finished-at="2025-12-08T10:38:56 IST" duration-ms="82" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- terminate -->
-        <test-method is-config="true" signature="initalize()[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:05:12 IST" name="initalize" finished-at="2025-12-01T10:05:13 IST" duration-ms="1310" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- initalize -->
-        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:05:13 IST" name="login" data-provider="excel" finished-at="2025-12-01T10:05:14 IST" duration-ms="1074" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[visual_user]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[secret_sauce]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- login -->
-        <test-method is-config="true" signature="terminate()[pri:0, instance:TestPackage.loginTest@115667d]" started-at="2025-12-01T10:05:14 IST" name="terminate" finished-at="2025-12-01T10:05:14 IST" duration-ms="159" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- terminate -->
-      </class> <!-- TestPackage.loginTest -->
-    </test> <!-- Test2 -->
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- login_cucumber.logintestrunner -->
+    </test> <!-- Test -->
   </suite> <!-- Suite -->
 </testng-results>
