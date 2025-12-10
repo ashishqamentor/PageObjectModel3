@@ -25,7 +25,7 @@
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">1 suite</span>
+      <span class="top-banner-font-1">1 suite, 1 failed test</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -39,7 +39,7 @@
         <div class="rounded-window">
           <div class="suite-header light-rounded-window-top">
             <a href="#" panel-name="suite-Suite" class="navigator-link">
-              <span class="suite-name border-passed">Suite</span>
+              <span class="suite-name border-failed">Suite</span>
             </a> <!-- navigator-link -->
           </div> <!-- suite-header light-rounded-window-top -->
           <div class="navigator-suite-content">
@@ -50,7 +50,7 @@
               <ul>
                 <li>
                   <a href="#" panel-name="test-xml-Suite" class="navigator-link ">
-                    <span>C:\Users\koush\eclipse-workspace\PageObjectModel3\login.xml</span>
+                    <span>C:\Users\koush\eclipse-workspace\PageObjectModel3\logincucumber.xml</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
@@ -60,7 +60,7 @@
                 </li>
                 <li>
                   <a href="#" panel-name="group-Suite" class="navigator-link ">
-                    <span>0 groups</span>
+                    <span>1 group</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
@@ -92,7 +92,21 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">4 methods,   4 passed</span>
+                    <span class="method-stats">5 methods, 1 failed,   4 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Suite" class="hide-methods failed suite-Suite"> (hide)</a> <!-- hide-methods failed suite-Suite -->
+                      <a href="#" panel-name="suite-Suite" class="show-methods failed suite-Suite"> (show)</a> <!-- show-methods failed suite-Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="login_cucumber.logintestrunner" class="method navigator-link" hash-for-method="runScenario(&quot;toverify to verify login&quot;, &quot;to verify login functionality.&quot;)">runScenario("toverify to verify login", "to verify login functionality.")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Suite -->
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -103,22 +117,22 @@
                     <div class="method-list-content passed suite-Suite">
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="TestPackage.loginTest" class="method navigator-link" hash-for-method="login(standard_user, secret_sauce)">login(standard_user, secret_sauce)</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Suite" title="login_cucumber.logintestrunner" class="method navigator-link" hash-for-method="runScenario(&quot;toverify to verify login&quot;, &quot;to verify login functionality.&quot;)">runScenario("toverify to verify login", "to verify login functionality.")</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="TestPackage.loginTest" class="method navigator-link" hash-for-method="login(visual_user, secret_sauce)">login(visual_user, secret_sauce)</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Suite" title="login_cucumber.logintestrunner" class="method navigator-link" hash-for-method="runScenario(&quot;toverify to verify login&quot;, &quot;to verify login functionality.&quot;)">runScenario("toverify to verify login", "to verify login functionality.")</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="TestPackage.loginTest" class="method navigator-link" hash-for-method="login(error_user, secret_sauce)">login(error_user, secret_sauce)</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Suite" title="login_cucumber.logintestrunner" class="method navigator-link" hash-for-method="runScenario(&quot;toverify to verify login&quot;, &quot;to verify login functionality.&quot;)">runScenario("toverify to verify login", "to verify login functionality.")</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="TestPackage.loginTest" class="method navigator-link" hash-for-method="login(problem_user, secret_sauce)">login(problem_user, secret_sauce)</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Suite" title="login_cucumber.logintestrunner" class="method navigator-link" hash-for-method="runScenario(&quot;toverify to verify login&quot;, &quot;to verify login functionality.&quot;)">runScenario("toverify to verify login", "to verify login functionality.")</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content passed suite-Suite -->
@@ -133,42 +147,74 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-Suite" class="panel Suite">
-          <div class="suite-Suite-class-passed">
+          <div class="suite-Suite-class-failed">
             <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">TestPackage.loginTest</span>
+              <img src="failed.png"/>
+              <span class="class-name">login_cucumber.logintestrunner</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="login(standard_user, secret_sauce)">
-                  </a> <!-- login(standard_user, secret_sauce) -->
-                  <span class="method-name">login</span>
-                  <span class="parameters">(standard_user,secret_sauce)</span>
+                  <a name="runScenario(&quot;toverify to verify login&quot;, &quot;to verify login functionality.&quot;)">
+                  </a> <!-- runScenario("toverify to verify login", "to verify login functionality.") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("toverify to verify login","to verify login functionality.")</span>
+                  <div class="stack-trace">java.lang.AssertionError: The following asserts failed:
+	expected [https://www.saucedemo.com/inventory.html] but found [https://www.saucedemo.com/]
+	at login_cucumber.loginStepdefination.inventorypage(loginStepdefination.java:47)
+	at ✽.Iventory page &quot;https://www.saucedemo.com/inventory.html&quot; should display.(file:///C:/Users/koush/eclipse-workspace/PageObjectModel3/src/test/java/featureFiles/login.feature:7)
+... Removed 2 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">login_cucumber.logintestrunner</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;toverify to verify login&quot;, &quot;to verify login functionality.&quot;)">
+                  </a> <!-- runScenario("toverify to verify login", "to verify login functionality.") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("toverify to verify login","to verify login functionality.")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
                 </div> <!-- method-content -->
               </div> <!-- method -->
               <div class="method">
                 <div class="method-content">
-                  <a name="login(visual_user, secret_sauce)">
-                  </a> <!-- login(visual_user, secret_sauce) -->
-                  <span class="method-name">login</span>
-                  <span class="parameters">(visual_user,secret_sauce)</span>
+                  <a name="runScenario(&quot;toverify to verify login&quot;, &quot;to verify login functionality.&quot;)">
+                  </a> <!-- runScenario("toverify to verify login", "to verify login functionality.") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("toverify to verify login","to verify login functionality.")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
                 </div> <!-- method-content -->
               </div> <!-- method -->
               <div class="method">
                 <div class="method-content">
-                  <a name="login(error_user, secret_sauce)">
-                  </a> <!-- login(error_user, secret_sauce) -->
-                  <span class="method-name">login</span>
-                  <span class="parameters">(error_user,secret_sauce)</span>
+                  <a name="runScenario(&quot;toverify to verify login&quot;, &quot;to verify login functionality.&quot;)">
+                  </a> <!-- runScenario("toverify to verify login", "to verify login functionality.") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("toverify to verify login","to verify login functionality.")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
                 </div> <!-- method-content -->
               </div> <!-- method -->
               <div class="method">
                 <div class="method-content">
-                  <a name="login(problem_user, secret_sauce)">
-                  </a> <!-- login(problem_user, secret_sauce) -->
-                  <span class="method-name">login</span>
-                  <span class="parameters">(problem_user,secret_sauce)</span>
+                  <a name="runScenario(&quot;toverify to verify login&quot;, &quot;to verify login functionality.&quot;)">
+                  </a> <!-- runScenario("toverify to verify login", "to verify login functionality.") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("toverify to verify login","to verify login functionality.")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -176,19 +222,16 @@
         </div> <!-- panel Suite -->
         <div panel-name="test-xml-Suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">C:\Users\koush\eclipse-workspace\PageObjectModel3\login.xml</span>
+            <span class="header-content">C:\Users\koush\eclipse-workspace\PageObjectModel3\logincucumber.xml</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <pre>
 &lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
 &lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
 &lt;suite name=&quot;Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
-  &lt;listeners&gt;
-    &lt;listener class-name=&quot;TestPackage.Listen&quot;/&gt;
-  &lt;/listeners&gt;
   &lt;test thread-count=&quot;5&quot; name=&quot;Test&quot; verbose=&quot;0&quot;&gt;
     &lt;classes&gt;
-      &lt;class name=&quot;TestPackage.loginTest&quot;/&gt;
+      &lt;class name=&quot;login_cucumber.logintestrunner&quot;/&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- Test --&gt;
 &lt;/suite&gt; &lt;!-- Suite --&gt;
@@ -212,6 +255,14 @@
             <span class="header-content">Groups for Suite</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">cucumber</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">runScenario</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
         <div panel-name="times-Suite" class="panel">
@@ -228,28 +279,32 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(4);
+data.addRows(5);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'login')
-data.setCell(0, 2, 'TestPackage.loginTest')
-data.setCell(0, 3, 934);
+data.setCell(0, 1, 'runScenario')
+data.setCell(0, 2, 'login_cucumber.logintestrunner')
+data.setCell(0, 3, 7671);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'login')
-data.setCell(1, 2, 'TestPackage.loginTest')
-data.setCell(1, 3, 735);
+data.setCell(1, 1, 'runScenario')
+data.setCell(1, 2, 'login_cucumber.logintestrunner')
+data.setCell(1, 3, 4526);
 data.setCell(2, 0, 2)
-data.setCell(2, 1, 'login')
-data.setCell(2, 2, 'TestPackage.loginTest')
-data.setCell(2, 3, 679);
+data.setCell(2, 1, 'runScenario')
+data.setCell(2, 2, 'login_cucumber.logintestrunner')
+data.setCell(2, 3, 2913);
 data.setCell(3, 0, 3)
-data.setCell(3, 1, 'login')
-data.setCell(3, 2, 'TestPackage.loginTest')
-data.setCell(3, 3, 613);
+data.setCell(3, 1, 'runScenario')
+data.setCell(3, 2, 'login_cucumber.logintestrunner')
+data.setCell(3, 3, 2724);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'runScenario')
+data.setCell(4, 2, 'login_cucumber.logintestrunner')
+data.setCell(4, 3, 2609);
 window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 2 seconds</span>
+              <span class="suite-total-time">Total running time: 20 seconds</span>
               <div id="times-div-Suite">
               </div> <!-- times-div-Suite -->
             </div> <!-- times-div -->
@@ -275,55 +330,37 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
-              <div class="chronological-class-name">TestPackage.loginTest</div> <!-- chronological-class-name -->
-              <div class="configuration-method before">
-                <span class="method-name">initalize</span>
+              <div class="chronological-class-name">login_cucumber.logintestrunner</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUpClass(org.testng.TestRunner@12e0f1cb)</span>
                 <span class="method-start">0 ms</span>
-              </div> <!-- configuration-method before -->
+              </div> <!-- configuration-class before -->
               <div class="test-method">
-                <span class="method-name">login(standard_user, secret_sauce)</span>
-                <span class="method-start">2995 ms</span>
+                <span class="method-name">runScenario("toverify to verify login", "to verify login functionality.")</span>
+                <span class="method-start">1578 ms</span>
               </div> <!-- test-method -->
-              <div class="configuration-method after">
-                <span class="method-name">terminate</span>
-                <span class="method-start">4419 ms</span>
-              </div> <!-- configuration-method after -->
-              <div class="configuration-method before">
-                <span class="method-name">initalize</span>
-                <span class="method-start">4608 ms</span>
-              </div> <!-- configuration-method before -->
               <div class="test-method">
-                <span class="method-name">login(problem_user, secret_sauce)</span>
-                <span class="method-start">5945 ms</span>
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("toverify to verify login", "to verify login functionality.")</span>
+                <span class="method-start">6122 ms</span>
               </div> <!-- test-method -->
-              <div class="configuration-method after">
-                <span class="method-name">terminate</span>
-                <span class="method-start">6787 ms</span>
-              </div> <!-- configuration-method after -->
-              <div class="configuration-method before">
-                <span class="method-name">initalize</span>
-                <span class="method-start">7106 ms</span>
-              </div> <!-- configuration-method before -->
               <div class="test-method">
-                <span class="method-name">login(error_user, secret_sauce)</span>
-                <span class="method-start">8116 ms</span>
+                <span class="method-name">runScenario("toverify to verify login", "to verify login functionality.")</span>
+                <span class="method-start">9049 ms</span>
               </div> <!-- test-method -->
-              <div class="configuration-method after">
-                <span class="method-name">terminate</span>
-                <span class="method-start">9034 ms</span>
-              </div> <!-- configuration-method after -->
-              <div class="configuration-method before">
-                <span class="method-name">initalize</span>
-                <span class="method-start">9211 ms</span>
-              </div> <!-- configuration-method before -->
               <div class="test-method">
-                <span class="method-name">login(visual_user, secret_sauce)</span>
-                <span class="method-start">10313 ms</span>
+                <span class="method-name">runScenario("toverify to verify login", "to verify login functionality.")</span>
+                <span class="method-start">16722 ms</span>
               </div> <!-- test-method -->
-              <div class="configuration-method after">
-                <span class="method-name">terminate</span>
-                <span class="method-start">11224 ms</span>
-              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">runScenario("toverify to verify login", "to verify login functionality.")</span>
+                <span class="method-start">19334 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDownClass</span>
+                <span class="method-start">22064 ms</span>
+              </div> <!-- configuration-class after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
       </div> <!-- main-panel-root -->

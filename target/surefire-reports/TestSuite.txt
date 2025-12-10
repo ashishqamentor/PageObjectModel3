@@ -1,4 +1,13 @@
 -------------------------------------------------------------------------------
 Test set: TestSuite
 -------------------------------------------------------------------------------
-Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 13.86 s -- in TestSuite
+Tests run: 5, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 23.50 s <<< FAILURE! -- in TestSuite
+login_cucumber.logintestrunner.runScenario["toverify to verify login", "to verify login functionality."](2) -- Time elapsed: 2.913 s <<< FAILURE!
+java.lang.AssertionError: 
+The following asserts failed:
+	expected [https://www.saucedemo.com/inventory.html] but found [https://www.saucedemo.com/]
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+	at login_cucumber.loginStepdefination.inventorypage(loginStepdefination.java:47)
+	at ✽.Iventory page "https://www.saucedemo.com/inventory.html" should display.(file:///C:/Users/koush/eclipse-workspace/PageObjectModel3/src/test/java/featureFiles/login.feature:7)
+
